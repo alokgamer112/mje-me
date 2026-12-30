@@ -1,0 +1,4 @@
+/auth/login
+/auth/password
+/auth/login?email=test@test.com
+/
